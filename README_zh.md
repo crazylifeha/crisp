@@ -22,6 +22,7 @@ CRISP 是一个面向遥感语义分割的模型实现。本仓库只包含 CRIS
 
 ```bash
 conda activate mamba
+pip install -U openmim
 pip install -r requirements.txt
 ```
 
@@ -86,6 +87,7 @@ Potsdam:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 POTSDAM_ROOT=/path/to/potsdam \
 mim train mmsegmentation configs/potsdam/crisp_potsdam_80k.py
 ```
@@ -94,6 +96,7 @@ Vaihingen:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 VAIHINGEN_ROOT=/path/to/vaihingen \
 mim train mmsegmentation configs/vaihingen/crisp_vaihingen_80k.py
 ```
@@ -102,6 +105,7 @@ LoveDA:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 LOVEDA_ROOT=/path/to/loveda \
 mim train mmsegmentation configs/loveda/crisp_loveda_80k.py
 ```
@@ -109,7 +113,7 @@ mim train mmsegmentation configs/loveda/crisp_loveda_80k.py
 如果你本地单独克隆了 MMSegmentation，也可以直接调用其训练入口：
 
 ```bash
-python /path/to/mmsegmentation/tools/train.py configs/potsdam/crisp_potsdam_80k.py
+CRISP_ROOT=$PWD python /path/to/mmsegmentation/tools/train.py configs/potsdam/crisp_potsdam_80k.py
 ```
 
 常用 mmseg 参数仍然可用，例如：

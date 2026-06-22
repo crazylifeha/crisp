@@ -22,6 +22,7 @@ Example:
 
 ```bash
 conda activate mamba
+pip install -U openmim
 pip install -r requirements.txt
 ```
 
@@ -86,6 +87,7 @@ Potsdam:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 POTSDAM_ROOT=/path/to/potsdam \
 mim train mmsegmentation configs/potsdam/crisp_potsdam_80k.py
 ```
@@ -94,6 +96,7 @@ Vaihingen:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 VAIHINGEN_ROOT=/path/to/vaihingen \
 mim train mmsegmentation configs/vaihingen/crisp_vaihingen_80k.py
 ```
@@ -102,6 +105,7 @@ LoveDA:
 
 ```bash
 cd /path/to/crisp-opensource
+CRISP_ROOT=$PWD \
 LOVEDA_ROOT=/path/to/loveda \
 mim train mmsegmentation configs/loveda/crisp_loveda_80k.py
 ```
@@ -109,7 +113,7 @@ mim train mmsegmentation configs/loveda/crisp_loveda_80k.py
 If you cloned MMSegmentation locally, you can also call its training entry directly:
 
 ```bash
-python /path/to/mmsegmentation/tools/train.py configs/potsdam/crisp_potsdam_80k.py
+CRISP_ROOT=$PWD python /path/to/mmsegmentation/tools/train.py configs/potsdam/crisp_potsdam_80k.py
 ```
 
 Standard mmseg options are still available, including:

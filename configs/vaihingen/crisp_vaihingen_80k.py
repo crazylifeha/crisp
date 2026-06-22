@@ -1,10 +1,15 @@
 """CRISP on Vaihingen."""
 
 import os
+import sys
 
 ignore_index = 255
 
 _base_ = ["../_base_/default_runtime.py"]
+
+repo_root = os.path.abspath(os.environ.get("CRISP_ROOT", os.getcwd()))
+if repo_root not in sys.path:
+    sys.path.insert(0, repo_root)
 
 custom_imports = dict(
     imports=[
