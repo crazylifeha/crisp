@@ -18,6 +18,16 @@ CRISP 是一个面向遥感语义分割的模型实现。本仓库只包含 CRIS
 - MMSegmentation 训练栈
 - `mamba-ssm`、`causal-conv1d` 等 Mamba 相关算子
 
+我们已在以下环境配置中对代码进行了验证与测试：
+- **CUDA**: 12.6
+- **PyTorch**: 2.7.1
+- **TorchVision**: 0.22.1
+- **MMCV**: 2.1.0
+- **MMEngine**: 0.10.7
+- **MMSegmentation**: 1.2.2
+- **mamba-ssm**: 2.2.5
+- **causal-conv1d**: 1.5.2
+
 示例：
 
 ```bash

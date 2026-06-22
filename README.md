@@ -18,6 +18,16 @@ Prepare a working deep learning environment first. The environment should includ
 - the MMSegmentation training stack
 - Mamba-related CUDA packages such as `mamba-ssm` and `causal-conv1d`
 
+Our code has been verified and tested under the following environment:
+- **CUDA**: 12.6
+- **PyTorch**: 2.7.1
+- **TorchVision**: 0.22.1
+- **MMCV**: 2.1.0
+- **MMEngine**: 0.10.7
+- **MMSegmentation**: 1.2.2
+- **mamba-ssm**: 2.2.5
+- **causal-conv1d**: 1.5.2
+
 Example:
 
 ```bash
