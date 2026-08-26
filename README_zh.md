@@ -9,6 +9,11 @@ Calibration-Aware Visual State Space Duality for Remote Sensing Semantic Segment
 
 </div>
 
+## Poster
+
+- ECCV 2026
+![poster](figures/poster.png)
+
 CRISP 是一个面向遥感语义分割的模型实现。本仓库只包含 CRISP 相关代码和公开实验配置，训练与评测依赖 MMSegmentation 的标准流程完成。
 
 ## 主要内容

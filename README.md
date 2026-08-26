@@ -9,6 +9,11 @@ Calibration-Aware Visual State Space Duality for Remote Sensing Semantic Segment
 
 </div>
 
+## Poster
+
+- ECCV 2026
+![poster](figures/poster.png)
+
 CRISP is a remote-sensing semantic segmentation model. This repository contains the CRISP implementation and released experiment configs. Training and evaluation are built on the standard MMSegmentation workflow.
 
 ## Contents
