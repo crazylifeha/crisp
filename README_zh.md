@@ -7,6 +7,8 @@ Calibration-Aware Visual State Space Duality for Remote Sensing Semantic Segment
 [![arXiv Paper](https://img.shields.io/badge/arXiv-2608.23746-B31B1B)](https://arxiv.org/abs/2608.23746)
 [![Conference](https://img.shields.io/badge/Conference-ECCV%202026-orange)](https://eccv.ecva.net/)
 
+![framework](figures/framework.jpg)
+
 </div>
 
 ## Poster
