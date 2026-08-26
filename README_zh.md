@@ -1,4 +1,13 @@
-# CRISP
+<div align="center">
+    
+# [ECCV 2026] CRISP
+
+Calibration-Aware Visual State Space Duality for Remote Sensing Semantic Segmentation
+
+[![arXiv Paper](https://img.shields.io/badge/arXiv-2608.23746-B31B1B)](https://arxiv.org/abs/2608.23746)
+[![Conference](https://img.shields.io/badge/Conference-ECCV%202026-orange)](https://eccv.ecva.net/)
+
+</div>
 
 CRISP 是一个面向遥感语义分割的模型实现。本仓库只包含 CRISP 相关代码和公开实验配置，训练与评测依赖 MMSegmentation 的标准流程完成。
 
